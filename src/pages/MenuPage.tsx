@@ -165,21 +165,13 @@ export default function MenuPage() {
         </div>
         <div className="menu-banner-text">
           <p className="menu-eyebrow">
-            {pickText(
-              "Traditional taste • Freshly brewed",
-              "ባህላዊ ጣዕም • ትኩስ ቡናቡና",
-              lang,
-            )}
+            {pickText("Alemitu Coffee", "አለሚቱ ቡና", lang)}
           </p>
           <h1 id="menu-title">
-            {pickText("Our Menu", "የእኛ የምግብ ዝርዝሮች", lang)}
+            {pickText("Our Menu", "የምግብና መጠጥ ዝርዝር", lang)}
           </h1>
           <p className="menu-banner-sub">
-            {pickText(
-              "Authentic Ethiopian flavors, crafted with love.",
-              "እውነተኛ የኢትዮጵያ ጣዕም፣ በፍቅር የተዘጋጀ።",
-              lang,
-            )}
+            {pickText("Prices in Ethiopian birr", "ዋጋዎች በብር", lang)}
           </p>
         </div>
       </section>
