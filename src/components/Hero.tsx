@@ -27,24 +27,16 @@ export default function Hero() {
           </div>
           <p className="hero-hours">Tue – Sun · 9 AM – 5 PM</p>
         </div>
-        <div className="hero-image-wrapper">
-          <div className="hero-float">
-            <img
-              src={heroImg}
-              width="1200"
-              height="859"
-              alt="Traditional Ethiopian jebena coffee pot beside a painted cup with a splash of coffee, surrounded by coffee beans and spices"
-              className="hero-image"
-            />
-            <span className="hero-ripple" aria-hidden="true" />
-            <span className="hero-ripple hero-ripple-2" aria-hidden="true" />
-            <span className="hero-ripple hero-ripple-3" aria-hidden="true" />
-            <span className="hero-steam hero-steam-1" aria-hidden="true" />
-            <span className="hero-steam hero-steam-2" aria-hidden="true" />
-            <span className="hero-steam hero-steam-3" aria-hidden="true" />
-            <span className="hero-steam hero-steam-4" aria-hidden="true" />
-            <span className="hero-steam hero-steam-5" aria-hidden="true" />
-          </div>
+      </div>
+      <div className="hero-scene">
+        <div className="hero-photo">
+          <img
+            src={heroImg}
+            width="1402"
+            height="1122"
+            fetchPriority="high"
+            alt="Ethiopian coffee in a hand-painted cup beside a clay jebena on a wooden table"
+          />
         </div>
       </div>
     </section>

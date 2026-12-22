@@ -12,7 +12,9 @@ header .nav-bar {
 }
 
 .nav-bar .nv-logo .nav-text {
-  font: 600 1.85rem Georgia, serif;
+  font:
+    600 1.85rem Georgia,
+    serif;
   letter-spacing: -0.04em;
 }
 
@@ -22,9 +24,8 @@ header .nav-bar {
 }
 
 .hero-section {
-  background:
-    radial-gradient(ellipse at 78% 55%, #753425, transparent 48%),
-    var(--primary-color);
+  --scene-bg: #301015;
+  background: linear-gradient(145deg, #41151c, var(--scene-bg) 54%);
 }
 
 .hero-section::after {
@@ -34,7 +35,7 @@ header .nav-bar {
 
 .hero-section,
 .hero-section .section-content {
-  min-height: 100svh;
+  min-height: max(100svh, min(51vw + 4.5rem, 70rem));
 }
 
 .hero-section .section-content {
@@ -70,7 +71,9 @@ header .nav-bar {
 
 .hero-section .hero-details .title {
   margin-top: 1.3rem;
-  font: 400 clamp(4rem, 8.3vw, 8.5rem) / 0.94 Georgia, serif;
+  font:
+    400 clamp(4rem, 8.3vw, 8.5rem) / 0.94 Georgia,
+    serif;
   letter-spacing: -0.055em;
   color: #fff6e6;
 }
@@ -117,17 +120,37 @@ header .nav-bar {
   animation-delay: 0.5s;
 }
 
-.hero-section .hero-image-wrapper {
-  min-width: 0;
-  flex: 0 0 57%;
-  max-width: none;
-  margin-right: -3%;
+/* The photo and its effects share a single, uncropped coordinate system. */
+.hero-scene {
+  position: absolute;
+  inset: 4.5rem 0 0 auto;
+  width: min(64%, 50% + 14rem, 87rem);
+  container-type: size;
+  display: grid;
+  place-items: center;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr);
+  overflow: hidden;
+  pointer-events: none;
+  mask-image: linear-gradient(to right, transparent, #0004 12%, black 31%);
 }
 
-.hero-image {
+.hero-photo {
+  position: relative;
+  width: clamp(100cqw, 125cqh, 120cqw);
+  justify-self: center;
+}
+
+.hero-photo img {
   display: block;
   height: auto;
-  filter: drop-shadow(0 24px 22px #1c080855);
+  width: 100%;
+}
+
+@container (aspect-ratio < 25/24) {
+  .hero-photo {
+    mask-image: linear-gradient(transparent, black 12%, black 88%, transparent);
+  }
 }
 
 .hero-details a:focus-visible,
@@ -138,21 +161,46 @@ header .nav-bar {
 
 @media (max-width: 900px) {
   .hero-section {
-    background:
-      radial-gradient(ellipse at 50% 28%, #753425, transparent 43%),
-      var(--primary-color);
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: flex-end;
+    padding-block: 4.5rem 2.5rem;
+    background: var(--scene-bg);
   }
 
   .hero-section .section-content {
+    justify-content: center;
+    min-height: auto;
+    flex: 1;
     width: 92%;
-    gap: 1rem;
-    padding-block: 6rem 3rem;
+    padding: 0;
   }
 
-  .hero-section .hero-image-wrapper {
-    width: min(92%, 45svh, 26rem);
-    margin: 0;
+  .hero-scene {
+    position: relative;
+    inset: auto;
+    container-type: normal;
+    display: block;
     flex: none;
+    width: min(100%, 45rem);
+    margin: 0 auto 1rem;
+    mask-image: linear-gradient(black 75%, transparent);
+  }
+
+  .hero-photo {
+    width: 100%;
+  }
+
+  @media (min-width: 721px) {
+    .hero-photo {
+      mask-image: linear-gradient(
+        to right,
+        transparent,
+        black 12%,
+        black 88%,
+        transparent
+      );
+    }
   }
 
   .hero-details {
@@ -165,7 +213,7 @@ header .nav-bar {
 
   .hero-section .hero-details .title {
     margin-top: 0.75rem;
-    font-size: clamp(2rem, 10vw, 4.5rem);
+    font-size: clamp(2rem, 11vw, 4.5rem);
     line-height: 1.05;
   }
 
