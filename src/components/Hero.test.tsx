@@ -8,7 +8,7 @@ describe("Hero", () => {
     render(<Hero />, { wrapper: MemoryRouter });
 
     expect(
-      screen.getAllByRole("heading", { level: 1, name: "Best Coffee" }),
+      screen.getAllByRole("heading", { level: 1, name: "Ethiopian coffee." }),
     ).toHaveLength(1);
   });
 
