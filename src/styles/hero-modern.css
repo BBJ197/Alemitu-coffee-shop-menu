@@ -184,7 +184,7 @@ header .nav-bar {
     flex: none;
     width: min(100%, 45rem);
     margin: 0 auto 1rem;
-    mask-image: linear-gradient(black 75%, transparent);
+    mask-image: linear-gradient(black 85%, transparent);
   }
 
   .hero-photo {
@@ -236,14 +236,15 @@ header .nav-bar {
   }
 }
 
-/* The coffee surface is centered at (888, 590) in the 1402 × 1122 photo. */
+/* Match the steam to the mouth of the jebena in the poster. */
 .coffee-steam {
   position: absolute;
-  width: 39%;
-  height: 49%;
-  left: 43.84%;
-  bottom: 47.4%;
-  filter: blur(clamp(1px, 0.15vw, 2.5px));
+  width: 22%;
+  height: 23%;
+  left: 47%;
+  bottom: 80.8%;
+  opacity: 0.95;
+  filter: blur(1.2px);
   pointer-events: none;
 }
 

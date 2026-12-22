@@ -36,7 +36,7 @@ export default function Hero() {
             width="1402"
             height="1122"
             fetchPriority="high"
-            alt="Ethiopian coffee in a hand-painted cup beside a clay jebena on a wooden table"
+            alt="Black clay jebena on a woven stand beside a floral coffee cup and burning incense"
           />
           <CoffeeSteam />
         </div>
