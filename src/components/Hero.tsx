@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import heroImg from "../assets/images/hero.webp";
+import CoffeeSteam from "./CoffeeSteam";
 
 export default function Hero() {
   return (
@@ -37,6 +38,7 @@ export default function Hero() {
             fetchPriority="high"
             alt="Ethiopian coffee in a hand-painted cup beside a clay jebena on a wooden table"
           />
+          <CoffeeSteam />
         </div>
       </div>
     </section>

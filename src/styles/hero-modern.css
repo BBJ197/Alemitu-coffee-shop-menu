@@ -235,3 +235,20 @@ header .nav-bar {
     font-size: 0.9rem;
   }
 }
+
+/* The coffee surface is centered at (888, 590) in the 1402 × 1122 photo. */
+.coffee-steam {
+  position: absolute;
+  width: 39%;
+  height: 49%;
+  left: 43.84%;
+  bottom: 47.4%;
+  filter: blur(clamp(1px, 0.15vw, 2.5px));
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .coffee-steam {
+    display: none;
+  }
+}
