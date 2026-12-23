@@ -1,6 +1,5 @@
 import { Link } from "react-router-dom";
-import heroImg from "../assets/images/hero.webp";
-import CoffeeSteam from "./CoffeeSteam";
+import CoffeeCeremony from "./CoffeeCeremony";
 
 export default function Hero() {
   return (
@@ -29,18 +28,7 @@ export default function Hero() {
           <p className="hero-hours">Tue – Sun · 9 AM – 5 PM</p>
         </div>
       </div>
-      <div className="hero-scene">
-        <div className="hero-photo">
-          <img
-            src={heroImg}
-            width="1402"
-            height="1122"
-            fetchPriority="high"
-            alt="Black clay jebena on a woven stand beside a floral coffee cup and burning incense"
-          />
-          <CoffeeSteam />
-        </div>
-      </div>
+      <CoffeeCeremony />
     </section>
   );
 }
